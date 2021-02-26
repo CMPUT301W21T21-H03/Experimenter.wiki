@@ -1,0 +1,1 @@
+![Storyboard](https://github.com/CMPUT301W21T21-H03/DivineInspiration/blob/master/doc/storyboard.png)
