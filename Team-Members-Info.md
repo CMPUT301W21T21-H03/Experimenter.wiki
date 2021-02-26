@@ -1,7 +1,13 @@
-Welcome to the DivineInspiration wiki!
-Adit 
-Sheldon
-Andrew
-Ray 
-Aniket
-James 
+Team Member Information!   
+  
+Adit :   
+    
+Sheldon  : 
+   
+Andrew : 
+    
+Ray   : 
+   
+Aniket :  
+   
+James  :    
