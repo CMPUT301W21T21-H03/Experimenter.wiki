@@ -1,1 +1,1 @@
-![UML](https://github.com/CMPUT301W21T21-H03/DivineInspiration/blob/master/doc/UML.png)
+![UML](https://github.com/CMPUT301W21T21-H03/DivineInspiration/blob/master/doc/UML.jpg)
