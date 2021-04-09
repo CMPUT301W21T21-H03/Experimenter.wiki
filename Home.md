@@ -6,6 +6,7 @@ On the Right Side there is a Page Tab Click on it and select the appropriate pag
 * [Storyboard](https://github.com/CMPUT301W21T21-H03/DivineInspiration/wiki/Storyboard)
 * [UML](https://github.com/CMPUT301W21T21-H03/DivineInspiration/wiki/UML)
 * [JavaDoc](https://cmput301w21t21-h03.github.io/JavaDocs/)
+* [Work Cited](https://github.com/CMPUT301W21T21-H03/DivineInspiration/wiki/Work-Cited)
 
 ## Team 👨‍👨‍👦
 
